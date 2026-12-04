@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Hazeltree provides cloud‑based treasury and liquidity management solutions for hedge funds, private markets and fund administrators. Its platform offers cash sweeping, margin replication, data insights, and finance tools that improve transparency, risk mitigation and returns for alternative investment managers.
+Hazeltree provides treasury and liquidity management solutions for hedge funds, private markets and fund administrators. Its platform offers cash management, margin replication, data insights, and automated sweeps, helping investment managers reduce risk, increase returns, and gain real‑time visibility into cash and collateral. Over 500 sophisticated investment firms with more than $4 trillion in client assets rely on Hazeltree’s cloud‑based services to streamline treasury operations and optimize liquidity across global markets.
 
-**Areas:** Company · Treasury · Liquidity · Hedge Funds · Private Markets
+**Areas:** Company · Treasury · Liquidity · Hedge Funds · Financial Services
 
 ## Hazeltree on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Hazeltree is published on APIs.io rather than in this re
 
 ### APIs (1)
 
-- [Hazeltree API](https://apis.io/apis/hazeltree/hazeltree-api/) — Hazeltree provides treasury and liquidity management solutions; no public machine‑readable API contract was found.
+- [Hazeltree API](https://apis.io/apis/hazeltree/hazeltree-api/) — Treasury and liquidity management API (no public machine‑readable spec discovered)
 
 ### Published properties
 
